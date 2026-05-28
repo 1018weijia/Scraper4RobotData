@@ -23,8 +23,6 @@ output/*
 logs/*
 !logs/.gitkeep
 
-# Local experiment / legacy data folders
-data_put_rings/
 
 # Runtime artifacts
 *.part
