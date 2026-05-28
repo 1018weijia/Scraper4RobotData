@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Scraped data & generated datasets (do not commit)
+data/*
+!data/.gitkeep
+output/*
+!output/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Local experiment / legacy data folders
+data_put_rings/
+
+# Runtime artifacts
+*.part
+*.log
+.DS_Store
+.env
+.env.*
+
+# Local test & visualization outputs
+test_action.json
+*.parquet
+joint_comparison.png

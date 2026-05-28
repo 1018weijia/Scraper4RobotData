@@ -1,0 +1,6 @@
+playwright>=1.44.0
+requests>=2.31.0
+tqdm>=4.66.0
+pandas>=2.0.0
+pyarrow>=15.0.0
+matplotlib>=3.8.0

@@ -1,0 +1,25 @@
+{
+  "state_keys": [
+    "follow_left_joint_pos_0",
+    "follow_left_joint_pos_1",
+    "follow_left_joint_pos_2",
+    "follow_left_joint_pos_3",
+    "follow_left_joint_pos_4",
+    "follow_left_joint_pos_5",
+    "follow_left_joint_pos_6",
+    "follow_right_joint_pos_0",
+    "follow_right_joint_pos_1",
+    "follow_right_joint_pos_2",
+    "follow_right_joint_pos_3",
+    "follow_right_joint_pos_4",
+    "follow_right_joint_pos_5",
+    "follow_right_joint_pos_6"
+  ],
+  "action_column": "action",
+  "observation_column": "observation.state",
+  "video_keys": {
+    "faceImg.mp4": "observation.images.faceImg",
+    "leftImg.mp4": "observation.images.leftImg",
+    "rightImg.mp4": "observation.images.rightImg"
+  }
+}
